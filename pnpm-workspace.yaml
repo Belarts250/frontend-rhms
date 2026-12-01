@@ -1,0 +1,4 @@
+allowBuilds:
+  # ESLint works without this optional native resolver build. Explicitly decline
+  # it so pnpm does not halt every script awaiting an approval decision.
+  unrs-resolver: false

@@ -1,0 +1,12 @@
+▲ Next.js 16.4.0 (webpack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.1:3000
+✓ Ready in 860ms
+✓ Running next.config.ts took 63ms
+
+ GET /login 200 in 802ms (next.js: 413ms, application-code: 389ms)
+ GET /api/auth/me 401 in 405ms (next.js: 346ms, application-code: 58ms)
+ POST /api/auth/login 200 in 927ms (next.js: 159ms, application-code: 768ms)
+ GET /api/auth/me 200 in 412ms (next.js: 158ms, application-code: 253ms)
+[?25h
+[ELIFECYCLE] Command failed with exit code 1.

@@ -1,0 +1,19 @@
+▲ Next.js 16.4.0 (webpack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.1:3000
+✓ Ready in 1091ms
+✓ Running next.config.ts took 55ms
+
+ GET /login 200 in 1303ms (next.js: 1028ms, application-code: 275ms)
+ GET /login 200 in 502ms (next.js: 329ms, application-code: 173ms)
+ GET /admin 200 in 827ms (next.js: 473ms, application-code: 354ms)
+ GET /login 200 in 93ms (next.js: 64ms, application-code: 29ms)
+ GET /admin 200 in 1012ms (next.js: 131ms, application-code: 881ms)
+ GET /admin 200 in 974ms (next.js: 64ms, application-code: 910ms)
+ GET /admin 200 in 119ms (next.js: 11ms, application-code: 108ms)
+ GET /login 200 in 75ms (next.js: 7ms, application-code: 68ms)
+ GET /admin 200 in 75ms (next.js: 8ms, application-code: 67ms)
+○ Compiling /page ...
+ GET / 307 in 652ms (next.js: 394ms, application-code: 259ms)
+ GET /student 200 in 675ms (next.js: 347ms, application-code: 329ms)
+ GET /login 200 in 1367ms (next.js: 500ms, application-code: 866ms)

@@ -1,0 +1,28 @@
+Progress: resolved 1, reused 0, downloaded 0, added 0
+[WARN] deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+Progress: resolved 10, reused 5, downloaded 0, added 0
+Progress: resolved 11, reused 9, downloaded 0, added 0
+Progress: resolved 67, reused 46, downloaded 0, added 0
+Progress: resolved 76, reused 64, downloaded 0, added 0
+Progress: resolved 162, reused 121, downloaded 0, added 0
+Progress: resolved 201, reused 152, downloaded 0, added 0
+Progress: resolved 223, reused 163, downloaded 0, added 0
+Progress: resolved 300, reused 216, downloaded 0, added 0
+Progress: resolved 328, reused 250, downloaded 0, added 0
+Progress: resolved 416, reused 333, downloaded 0, added 0
+Progress: resolved 433, reused 355, downloaded 0, added 0
+Packages: +353
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 433, reused 355, downloaded 1, added 0
+Packages are copied from the content-addressable store to the virtual store.
+  Content-addressable store is at: C:\Users\user\AppData\Local\pnpm-store\v11
+  Virtual store is at:             node_modules/.pnpm
+Progress: resolved 433, reused 355, downloaded 1, added 1
+Progress: resolved 433, reused 355, downloaded 2, added 1
+Progress: resolved 433, reused 355, downloaded 2, added 2
+Progress: resolved 433, reused 355, downloaded 3, added 2
+[WARN] GET https://registry.npmjs.org/next/-/next-16.4.0.tgz error (23). Will retry in 10 seconds. 2 retries left.
+Progress: resolved 433, reused 355, downloaded 3, added 3
+[WARN] GET https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.4.0.tgz error (23). Will retry in 10 seconds. 2 retries left.
+[WARN] GET https://registry.npmjs.org/next/-/next-16.4.0.tgz error (23). Will retry in 1 minute. 1 retries left.
+[WARN] GET https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.4.0.tgz error (23). Will retry in 1 minute. 1 retries left.

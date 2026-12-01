@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="144pt" height="144pt" viewBox="0 0 144 144" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 144 
+L 144 144 
+L 144 0 
+L 0 0 
+L 0 144 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 72 144 
+C 91.088264 144 109.414248 136.409129 122.911688 122.911688 
+C 136.409129 109.414248 144 91.088264 144 72 
+C 144 52.911736 136.409129 34.585752 122.911688 21.088312 
+C 109.414248 7.590871 91.088264 0 72 0 
+L 72 10.08 
+C 88.415907 10.08 104.176253 16.608149 115.784052 28.215948 
+C 127.391851 39.823747 133.92 55.584093 133.92 72 
+C 133.92 88.415907 127.391851 104.176253 115.784052 115.784052 
+C 104.176253 127.391851 88.415907 133.92 72 133.92 
+z
+" style="fill: #21456f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 2.453341 53.365029 
+C -0.40491 64.032163 -0.771007 75.215269 1.38346 86.046503 
+C 3.537926 96.877737 8.155745 107.06948 14.878559 115.830823 
+C 21.601374 124.592165 30.250663 131.690453 40.155214 136.574837 
+C 50.059766 141.459222 60.95657 144 72 144 
+L 72 133.92 
+C 62.50265 133.92 53.131399 131.734931 44.613484 127.53436 
+C 36.09557 123.33379 28.657182 117.229262 22.875561 109.694508 
+C 17.093941 102.159753 13.122617 93.394854 11.269775 84.079993 
+C 9.416934 74.765132 9.731778 65.147661 12.189873 55.973925 
+z
+" style="fill: #6a829f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 72 0 
+C 56.153239 -0 40.741258 5.231663 28.169177 14.878559 
+C 15.597097 24.525456 6.554784 38.058233 2.453341 53.365029 
+L 12.189873 55.973925 
+C 15.717114 42.810081 23.493503 31.171892 34.305492 22.875561 
+C 45.117481 14.57923 58.371786 10.08 72 10.08 
+z
+" style="fill: #496689"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+  </g>
+ </g>
+</svg>

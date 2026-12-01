@@ -1,0 +1,27 @@
+$ node --max-old-space-size=4096 ./node_modules/next/dist/bin/next dev --webpack
+⚠ Your version of Next.js is affected by a known security vulnerability. This command is continuing after the upgrade reminder.
+Reference: https://registry.npmjs.org/-/npm/v1/security/advisories/bulk
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Sign-in request could not be completed. TypeError: Failed to fetch
+    at loginRequest (components\auth-client.ts:51:26)
+    at PortalProvider.useCallback[login] (components\portal-context.tsx:467:44)
+    at handleSubmit (components\auth-gate.tsx:98:77)
+  49 |
+  50 | export async function loginRequest(email: string, password: string) {
+> 51 |   const response = await fetch(urlFor("login"), {
+     |                          ^
+  52 |     method: "POST",
+  53 |     headers: { "Content-Type": "application/json" },
+  54 |     body: JSON.stringify({ email, password }), (components\portal-context.tsx:482:17)
+[browser] Sign-in request could not be completed. TypeError: Failed to fetch
+    at loginRequest (components\auth-client.ts:51:26)
+    at PortalProvider.useCallback[login] (components\portal-context.tsx:467:44)
+    at handleSubmit (components\auth-gate.tsx:98:77)
+  49 |
+  50 | export async function loginRequest(email: string, password: string) {
+> 51 |   const response = await fetch(urlFor("login"), {
+     |                          ^
+  52 |     method: "POST",
+  53 |     headers: { "Content-Type": "application/json" },
+  54 |     body: JSON.stringify({ email, password }), (components\portal-context.tsx:482:17)
